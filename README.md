@@ -171,12 +171,12 @@ Beautiful, user-friendly Single Page Application for spa bookings.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=markpatel044&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=markpatel044&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=markpatel13&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=markpatel13&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=markpatel044&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=markpatel13&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
 
 </div>
 
@@ -185,7 +185,7 @@ Beautiful, user-friendly Single Page Application for spa bookings.
 ## 📈 Contribution Graph
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=markpatel044&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=7C3AED&point=ffffff" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=markpatel13&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=7C3AED&point=ffffff" />
 </div>
 
 ---
