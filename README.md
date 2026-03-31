@@ -182,15 +182,7 @@ Beautiful, user-friendly Single Page Application for spa bookings.
 
 ---
 
-## 📈 Contribution Graph
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=markpatel13&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=7C3AED&point=ffffff" />
-</div>
-
----
-
-<div align="center">
 
 ### 💬 Let's Connect & Build Together!
 
